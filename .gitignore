@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Voice recordings and participant data: never commit
+recordings/
+participant_data/
+*.wav
+*.m4a
+*.mp3
+*.ogg
+*.flac
+*.webm
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.gradio/
+
+# Rebuilt from data/chunks.jsonl
+data/index/

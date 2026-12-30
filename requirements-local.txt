@@ -1,0 +1,6 @@
+# Laptop: code, tests and UI only. Models run in Colab. Python 3.14 is supported.
+pypdf
+beautifulsoup4
+pytest
+gradio
+nbformat

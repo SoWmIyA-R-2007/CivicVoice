@@ -1,0 +1,6 @@
+# Colab T4. Pin these after the first working run (versions are saved in results/phase0.json).
+transformers
+accelerate
+bitsandbytes
+onnxruntime
+jiwer
